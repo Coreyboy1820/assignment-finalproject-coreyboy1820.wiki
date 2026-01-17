@@ -35,7 +35,7 @@ Application2 code for the user space interrupt counter will be hosted in a repos
 We request 2 additional repositories for application 1 and 2.
 
 # Team project members:
-Corey Kelley ([coreyboy1820](https://github.com/Coreyboy1820)) Developer
+Corey Kelley ([coreyboy1820](https://github.com/Coreyboy1820)): Developer
 
 # Schedule Page
 [Schedule](https://github.com/users/Coreyboy1820/projects/3)
