@@ -17,13 +17,13 @@ The team owns the hardware components so we will be providing our own equipment.
 N/A
 
 # Previously Discussed Content
-The team will be referencing previous work done in the course and may take inspiration from it but we don't have plans to take much of the code.
+The team will be referencing previous work done in the course and may take inspiration from it but we don't have plans to use any of that code.
 
 # New Content
 The team is excited about learning more about boot loaders and how to integrate that into a embedded system. Additionally, dealing with hardware driven interrupts will be another exciting topic of interest.
 
 # Shared Material
-As mentioned earlier, the team may reference work done in other buildroot assignments for setup and may use the scripts from those repositories to ensure smooth use of the build tools.
+As mentioned earlier, the team may reference work done in other Buildroot assignments for setup and may use the scripts from those repositories to ensure smooth use of the build tools.
 
 # Source Code Organization
 
