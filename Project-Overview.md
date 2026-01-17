@@ -3,7 +3,7 @@ The primary purpose of this project is educational: to gain hands-on experience 
 
 The project is intentionally structured to start with a simple hardware input and progressively increase system complexity, allowing deeper exploration of Linux kernel internals, hardware interrupt handling, and kernel-to-userspace communication.
 
-<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/228fcf71-9e16-4383-9291-e0b108233bb2" />
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/e0972bb8-16c0-4a07-b4be-3e6d0b07cfde" />
 
 # Target Build System
 This project will be using Buildroot as the team is more comfortable with that build system.
