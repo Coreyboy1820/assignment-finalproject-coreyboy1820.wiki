@@ -1,6 +1,7 @@
 # Overview
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
-This projects purpose is primarily educational, the goal is to learn as much as I can about making something interrupt driven through hardware rather software while delivering data to a user space application. I also want to see how far I can take this project by starting simple with a button and becoming more complicated with time.
+The primary purpose of this project is educational: to gain hands-on experience designing, implementing, and extending an interrupt-driven embedded Linux system that interfaces directly with hardware events, rather than relying on software polling or high-level abstractions.
+
+The project is intentionally structured to start with a simple hardware input and progressively increase system complexity, allowing deeper exploration of Linux kernel internals, hardware interrupt handling, and kernel-to-userspace communication.
 
 # <insert block diagram here>
 
