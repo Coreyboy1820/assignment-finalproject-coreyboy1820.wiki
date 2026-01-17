@@ -1,37 +1,41 @@
 # Overview
 TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+This projects purpose is primarily educational, the goal is to learn as much as I can about making something interrupt driven through hardware rather software while delivering data to a user space application. I also want to see how far I can take this project by starting simple with a button and becoming more complicated with time.
+
+# <insert block diagram here>
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+This project will be using Buildroot as the team is more comfortable with that build system.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+The team will be integrating this project onto an RPI 5 to start with plans to port it to another platform in the future.
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+The team owns the hardware components so we will be providing our own equipment.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+N/A
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+The team will be referencing previous work done in the course and may take inspiration from it but we don't have plans to take much of the code.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+The team is excited about learning more about boot loaders and how to integrate that into a embedded system. Additionally, dealing with hardware driven interrupts will be another exciting topic of interest.
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+As mentioned earlier, the team may reference work done in other buildroot assignments for setup and may use the scripts from those repositories to ensure smooth use of the build tools.
 
 # Source Code Organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot or Yocto Repository will be hosted at https://github.com/Coreyboy1820/assignment-finalproject-coreyboy1820
 
-ApplicationX code will be hosted in in a repository at [TBD]
+Application1 code for the kernel interrupt driver will be hosted in a repository at https://github.com/Coreyboy1820/RPI-5-Linux-Kernel-hardware-driven-interrupt-driver
 
-We request X additional repositories for application Y and Z.
+Application2 code for the user space interrupt counter will be hosted in a repository at https://github.com/Coreyboy1820/RPI-5-User-Space-Interrupt-Event-Counter.
+
+We request 2 additional repositories for application 1 and 2.
 
 # Team project members:
-Corey Kelley (@coreyboy1820) Developer
+Corey Kelley ([coreyboy1820](https://github.com/Coreyboy1820)) Developer
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Schedule](https://github.com/users/Coreyboy1820/projects/3)
