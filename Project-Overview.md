@@ -5,7 +5,7 @@ The project is intentionally structured to start with a simple hardware input an
 
 <img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/e0972bb8-16c0-4a07-b4be-3e6d0b07cfde" />
 
-<img width="1924" height="1388" alt="image" src="https://github.com/user-attachments/assets/92be0363-7c31-4a2a-a39e-6af47baadaa0" />
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/92be0363-7c31-4a2a-a39e-6af47baadaa0" />
 
 
 
