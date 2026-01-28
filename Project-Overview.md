@@ -32,9 +32,9 @@ As mentioned earlier, the team may reference work done in other Buildroot assign
 
 Buildroot or Yocto Repository will be hosted at https://github.com/Coreyboy1820/assignment-finalproject-coreyboy1820
 
-Application1 code for the kernel interrupt driver will be hosted in a repository at https://github.com/Coreyboy1820/RPI-5-Linux-Kernel-hardware-driven-interrupt-driver
+Application1 code for the kernel interrupt driver will be hosted in a repository at https://github.com/Coreyboy1820/RPI-4-Linux-Kernel-hardware-driven-interrupt-driver
 
-Application2 code for the user space interrupt counter will be hosted in a repository at https://github.com/Coreyboy1820/RPI-5-User-Space-Interrupt-Event-Counter.
+Application2 code for the user space interrupt counter will be hosted in a repository at https://github.com/Coreyboy1820/RPI-4-User-Space-Interrupt-Event-Counter.
 
 We request 2 additional repositories for application 1 and 2.
 
