@@ -2,9 +2,11 @@
 The primary purpose of this project is educational: to gain hands-on experience designing, implementing, and extending an interrupt-driven embedded Linux system that interfaces directly with hardware events, rather than relying on software polling or high-level abstractions.
 
 The project is intentionally structured to start with a simple hardware input and progressively increase system complexity, allowing deeper exploration of Linux kernel internals, hardware interrupt handling, and kernel-to-userspace communication.
-
+ 
+## Software interactions
 <img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/e0972bb8-16c0-4a07-b4be-3e6d0b07cfde" />
 
+## Use case diagram
 <img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/92be0363-7c31-4a2a-a39e-6af47baadaa0" />
 
 
