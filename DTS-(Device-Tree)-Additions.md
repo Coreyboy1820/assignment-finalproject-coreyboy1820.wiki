@@ -7,6 +7,12 @@ Bits  | Desc\
 23-16 | Col\
 15-0  | Value
 
+| Bits     | Desc     |
+|----------|----------|
+| 31-24    | Row      |
+| 23-16    | Col      |
+| 15-0     | Value    |
+
 
 # Code
 ```
