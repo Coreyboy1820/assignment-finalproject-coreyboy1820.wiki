@@ -11,7 +11,7 @@ Bits  | Desc
 
 # Code
 `
-\/ {
+/ {
     keypad: keypad@0 {
         compatible = "corey,membrane-keypad";
         
