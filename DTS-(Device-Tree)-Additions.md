@@ -5,11 +5,11 @@ The device tree is how the kernel knows what hardware exists inside of it. It al
 Bits  | Desc\
 31-24 | Row\
 23-16 | Col\
-15-0  | Value\
+15-0  | Value
 
 
 # Code
-`
+`\
  {
     keypad: keypad@0 {
         compatible = "corey,membrane-keypad";
