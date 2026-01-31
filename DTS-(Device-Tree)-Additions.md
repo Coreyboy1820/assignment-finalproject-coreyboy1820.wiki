@@ -7,7 +7,6 @@ Bits  | Desc
 23-16 | Col
 15-0  | Value
 
-***
 
 # Code
 `
