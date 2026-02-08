@@ -6,7 +6,7 @@ The project is intentionally structured to start with a simple hardware input an
 For example, the original project was to implement a simple GPIO driver which will communicate up a button press up to used space, but is now much more complicated and uses a 4x4 keypad matrix which allows you to type and not just print something to console.
  
 ## Software interactions
-<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/e0972bb8-16c0-4a07-b4be-3e6d0b07cfde" />
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/1f6345e0-5152-45c6-99ab-db0c61f5b2bb" />
 
 ## Use case diagram
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/92be0363-7c31-4a2a-a39e-6af47baadaa0" />
