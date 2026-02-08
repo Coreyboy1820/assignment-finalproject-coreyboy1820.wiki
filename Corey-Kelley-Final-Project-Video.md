@@ -1,8 +1,8 @@
-#Overview
+# Overview
 This page provide's an overview of Corey Kelley's contribution to the AESD Final Project.
 
 # Video Outline
-
+https://drive.google.com/file/d/1D_5smw8X884JqAbLE_9042BVR5u_tvMe/view?usp=sharing
 
 The video demonstrates:
 
@@ -18,7 +18,7 @@ The most difficult parts of this project were:
 * Learning how to modify the DTS for a multi GPIO device
 * Learning the correct things to clean build at the correct time
 
-Lessons Learned
+# Lessons Learned
 The most important topics I learned from this project were:
 
 * The importance of finding ways to expedite processes such as writing scripts
