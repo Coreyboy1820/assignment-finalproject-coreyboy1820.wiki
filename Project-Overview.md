@@ -8,11 +8,6 @@ For example, the original project was to implement a simple GPIO driver which wi
 ## Software interactions
 <img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/1f6345e0-5152-45c6-99ab-db0c61f5b2bb" />
 
-## Use case diagram
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/92be0363-7c31-4a2a-a39e-6af47baadaa0" />
-
-
-
 # Target Build System
 This project will be using Buildroot as the team is more comfortable with that build system.
 
